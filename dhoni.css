@@ -1,0 +1,164 @@
+/* Light gradient portfolio styling for Dhoni page */
+:root {
+    color-scheme: light;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    background: #eef2ff;
+    color: #1f2937;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    background: linear-gradient(180deg, #f8fbff 0%, #edf2ff 48%, #ffffff 100%);
+}
+
+body {
+    line-height: 1.65;
+    font-size: 16px;
+}
+
+body > h1,
+body > h4 {
+    max-width: 960px;
+    margin: 1.2rem auto 0.3rem;
+    padding: 0 1rem;
+    text-align: center;
+}
+
+h1 {
+    font-size: clamp(2rem, 3vw, 3rem);
+    color: #0f172a;
+    letter-spacing: -0.03em;
+}
+
+h4 {
+    font-size: 1.1rem;
+    color: #475569;
+    font-weight: 500;
+}
+
+header,
+main,
+footer {
+    max-width: 960px;
+    margin: 1.5rem auto;
+    padding: 1.75rem;
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 24px;
+    box-shadow: 0 22px 48px rgba(15, 23, 42, 0.08);
+}
+
+header p,
+main p,
+footer p {
+    color: #334155;
+}
+
+header p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+header img,
+main img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 1rem;
+    box-shadow: 0 18px 34px rgba(15, 23, 42, 0.08);
+}
+
+header img {
+    float: right;
+    margin: 0 0 1rem 1.5rem;
+    width: min(240px, 38%);
+}
+
+main img {
+    float: right;
+    margin: 0 0 1rem 1.5rem;
+    width: min(260px, 42%);
+}
+
+h2,
+h3 {
+    color: #0f172a;
+    margin-top: 1.75rem;
+}
+
+h2 {
+    font-size: clamp(1.3rem, 2vw, 1.8rem);
+}
+
+h3 {
+    font-size: 1.25rem;
+}
+
+ul {
+    margin: 0.9rem 0 0 1.2rem;
+    padding: 0;
+    list-style: disc inside;
+}
+
+li {
+    margin-bottom: 0.65rem;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    margin: 2rem 0;
+    background: linear-gradient(90deg, rgba(147, 197, 253, 0), rgba(59, 130, 246, 0.3), rgba(147, 197, 253, 0));
+}
+
+footer {
+    background: rgba(248, 250, 255, 0.9);
+    text-align: center;
+    font-size: 0.95rem;
+    color: #475569;
+}
+
+footer a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+a {
+    color: #2563eb;
+}
+
+@media (max-width: 860px) {
+    header img,
+    main img {
+        float: none;
+        display: block;
+        margin: 1rem auto;
+        width: 100%;
+        max-width: 320px;
+    }
+}
+
+@media (max-width: 520px) {
+    header,
+    main,
+    footer {
+        padding: 1.25rem;
+        border-radius: 20px;
+    }
+
+    body > h1,
+    body > h4 {
+        padding: 0 0.8rem;
+    }
+}
